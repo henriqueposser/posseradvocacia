@@ -3,6 +3,8 @@ titulo: "CNPJ técnico e contratos agrários: o que muda no arrendamento e na pa
 resumo: "Quem arrenda terra precisa de CNPJ técnico em 2027? Veja quando o arrendador paga IBS e CBS, a dispensa do produtor rural e o que revisar no contrato."
 data: "2026-12-23"
 area: "Rural e agrário"
+capa: "cnpj-tecnico-arrendamento-parceria-rural.webp"
+alt_capa: "Proprietário e arrendatário conversam junto à cerca de uma lavoura recém-plantada"
 palavra_chave: "CNPJ técnico arrendamento rural"
 tipo: "doutrina"
 pesquisa: "Jusratio, 16/12/2026"
