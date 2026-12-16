@@ -5,6 +5,7 @@ data: "2026-09-03"
 area: "Rural e agrário"
 capa: "produtor-rural-cnpj-2026.webp"
 categorias_antigas: ["Prevenção Jurídica"]
+rascunho: true
 origem: "https://henriqueposseradvocacia.meublog.net/post/produtor-rural-cnpj-2026"
 ---
 
