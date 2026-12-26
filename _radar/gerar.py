@@ -231,6 +231,10 @@ def pagina_post(p, posts):
     }
     extra = f'  <meta property="article:published_time" content="{p["data"]}">\n  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     h = cabecalho(rel, f"{p['titulo']} · Radar jurídico", p["resumo"], url, p.get("capa"), "article", extra)
+    # página fixa (cabeçalho "fixa": true): mostra no topo a data da última atualização
+    atualizado = ""
+    if p.get("fixa") and p.get("atualizado"):
+        atualizado = f' · <strong>Atualizado em <time datetime="{p["atualizado"]}">{data_br(dt.date.fromisoformat(p["atualizado"]))}</time></strong>'
     capa = f'<figure class="artigo-capa"><img src="../img/{e(p["capa"])}" alt=""></figure>' if p.get("capa") else ""
     h += f"""
   <section class="hero radar-hero radar-hero--post">
@@ -239,7 +243,7 @@ def pagina_post(p, posts):
     <div class="wrap radar-hero-content">
       <p class="radar-eyebrow"><a href="../">Radar jurídico</a> · {e(p['area'])}</p>
       <h1>{e(p['titulo'])}</h1>
-      <p class="radar-hero-meta">Henrique Posser · OAB/RS 117.583 · <time datetime="{p['data']}">{data_br(p['data_obj'])}</time></p>
+      <p class="radar-hero-meta">Henrique Posser · OAB/RS 117.583 · <time datetime="{p['data']}">{data_br(p['data_obj'])}</time>{atualizado}</p>
     </div>
   </section>
 
